@@ -1,0 +1,40 @@
+# Visual Studio y otros IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# Archivos compilados
+Binaries/
+Plugins/**/Binaries/
+
+# Archivos temporales de compilación
+Intermediate/
+Plugins/**/Intermediate/
+
+# Archivos generados por Unreal
+Saved/
+DerivedDataCache/
+
+# Builds generados
+Build/*
+!Build/*/
+Build/*/**
+!Build/**/*.ico
+
+# Ejecutables y librerías compiladas
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.pch
+*.so
+*.dylib
